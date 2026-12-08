@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\TxSemanticLab.App.Base\TxSemanticLab.App.Base.csproj" />
+    <PackageReference Include="TinyChat" Version="2.3.3" />
+    <PackageReference Include="PDFiumCore" Version="157.0.8100" />
+    <PackageReference Include="Msagl.GraphViewerGDI" Version="1.2.1" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- Msagl 1.2.1's nuspec misspells WindowsForms as WinForms. UseWindowsForms supplies the correct framework. -->
+  <Target Name="RemoveInvalidMsaglFrameworkReference" AfterTargets="AddTransitiveFrameworkReferences" BeforeTargets="ResolveFrameworkReferences">
+    <ItemGroup>
+      <FrameworkReference Remove="Microsoft.WindowsDesktop.App.WinForms" />
+    </ItemGroup>
+  </Target>
+
+</Project>

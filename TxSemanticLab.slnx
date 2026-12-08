@@ -1,12 +1,12 @@
 <Solution>
   <Folder Name="/01.Core/">
-    <Project Path="TxSemanticLab.Core/TxSemanticLab.Core.csproj" />
+    <Project Path="src/TxSemanticLab.Core/TxSemanticLab.Core.csproj" />
   </Folder>
   <Folder Name="/02.Application/">
-    <Project Path="TxSemanticLab.App.Base/TxSemanticLab.App.Base.csproj" />
-    <Project Path="TxSemanticLab.App.Win/TxSemanticLab.App.Win.csproj" />
+    <Project Path="src/TxSemanticLab.App.Base/TxSemanticLab.App.Base.csproj" />
+    <Project Path="src/TxSemanticLab.App.Win/TxSemanticLab.App.Win.csproj" />
   </Folder>
   <Folder Name="/09.Test/">
-    <Project Path="TxSemanticLab.Test.Win/TxSemanticLab.Test.Win.csproj" />
+    <Project Path="tests/TxSemanticLab.Test.Win/TxSemanticLab.Test.Win.csproj" />
   </Folder>
 </Solution>

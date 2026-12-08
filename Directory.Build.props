@@ -1,0 +1,10 @@
+<Project>
+  <!-- Keep CPU and CUDA native DLLs and restore assets in separate folders. -->
+  <PropertyGroup Condition="'$(TxSemanticLabUseCuda)' == 'true'">
+    <BaseOutputPath>bin\cuda\</BaseOutputPath>
+    <BaseIntermediateOutputPath>obj\cuda\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin\**;obj\**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>

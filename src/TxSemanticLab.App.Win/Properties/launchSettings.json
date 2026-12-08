@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "TxSemanticLab Local": {
+      "workingDirectory": "E:\\DevSpace\\Myspace_2025v1\\MyProjects\\TxSemanticLab",
+      "commandName": "Project",
+      "commandLineArgs": "--workspace Data/demos/gpu-latency-20261112-fcd2c5d1 --document-id stage11-local-document --dataset-id stage11-pending-human-review"
+    }
+  }
+}

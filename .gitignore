@@ -3,6 +3,12 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
+# Csutom
+.*/
+*.[Hh]idden.*
+*.zip
+*.7z
+
 # User-specific files
 *.rsuser
 *.suo
@@ -361,3 +367,35 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Local TxSemanticLab research data
+# Build and IDE output
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+**/TestResults/
+*.trx
+*.coverage*
+
+# Synced references and private local research data
+/sources/
+**/Data/
+/Models/
+**/Config/
+*.pdf
+*.ttl
+*.db
+*.db-*
+*.sqlite*
+*.onnx
+*.gguf
+*.safetensors
+
+
+
+# Public synthetic example only; private RDF remains ignored
+!docs/examples/condition-links/schema.ttl
+!docs/examples/condition-links/asserted.ttl
+!docs/examples/source-linked-conditions/schema.ttl
