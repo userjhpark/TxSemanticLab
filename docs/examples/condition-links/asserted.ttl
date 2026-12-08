@@ -1,0 +1,8 @@
+@prefix ex: <urn:txsemanticlab:example:condition-links:v1:> .
+
+# Invented identifiers, no private regulations, numbers or entitlement facts.
+ex:syntheticCap a ex:Rule ;
+    ex:requiresCondition ex:syntheticBasic ;
+    ex:hasAlternativeCondition ex:syntheticMonthly .
+ex:syntheticBasic a ex:RequiredCondition .
+ex:syntheticMonthly a ex:AlternativeCondition .
